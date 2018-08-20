@@ -28,3 +28,5 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 # 3. Hello World!
 1. Your first ellipse
 2. Explanation: Setup & Draw
+3. Coordinates
+4. Color
