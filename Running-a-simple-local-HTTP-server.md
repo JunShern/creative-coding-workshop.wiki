@@ -1,5 +1,7 @@
 _Source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server)_
 
+_Also refer: [p5.js wiki](https://github.com/processing/p5.js/wiki/Local-server)_
+
 When we simply open a `.html` file using a web browser, the browser is running it as a **local file**. 
 
 This is fine for testing simple programs, but you may find that when you want to do things like loading a local image file or `.csv` file into p5.js, the browser won't allow you to do that from a local file. This is because these methods of loading files involve **asynchronous requests** which most browsers will restrict on local files for security reasons (for more on web security, read [Website security](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Website_security)).
