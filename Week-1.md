@@ -15,8 +15,8 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 - **... then offer your shoulder.** Share what you make. If you've made a tool that is helpful to yourself, it's very likely that it'll be useful to someone else!
 - **Don't be a genius.** With great power comes great responsibility. Do away with the "genius programmer" stereotypes, instead propagate the good ideals of tech like 
   - hunger for acquiring and sharing knowledge,
-  - being nerdy = being unashamedly enthusiastic about things you love, use your enthusiasm to excite others,
-  - being optimistic about the future and using your skills to build that in the present.
+  - be nerdy = be unashamedly enthusiastic about things you love, use your enthusiasm to excite others,
+  - be optimistic about the future and use your skills to build that in the present.
 
 ## How we'll work:
 - These sessions are designed to be a tour of what's possible. We'll cover quite a lot of ground, but with not enough time to go into great detail, so I hope you'll understand all the topics but don't be discouraged if you can't recreate all the examples from scratch on your own! It takes practice.
