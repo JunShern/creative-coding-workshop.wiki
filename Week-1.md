@@ -11,8 +11,12 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 ## Top tips:
 - **Don't get comfortable.** JavaScript is constantly changing - as is most of computing in general. Don't get too attached to one programming language or one way of doing things - always be learning and looking for better ways to do things. One day programming will be obsolete, and that's a good thing because it means that something better has replaced it. 
 - **Experiment and explore.** Don't ask _what will happen if I do this?_ Try it, break it, and understand it! "move fast and break things"
-- **Stand on the shoulders of giants...** When you first approach a problem, look online. 90% of the time, others have faced the same problem and shared their solutions online. Don't be afraid to reuse code (but don't steal, always give credit!), nobody makes anything all by themselves.
+- **Stand on the shoulders of giants ...** When you're stuck on a problem, look online. 90% of the time, others have faced the same problem and shared their solutions online. Don't be afraid to reuse code (but don't steal, always give credit!), nobody makes anything all by themselves.
 - **... then offer your shoulder.** Share what you make. If you've made a tool that is helpful to yourself, it's very likely that it'll be useful to someone else!
+- **Don't be a genius.** With great power comes great responsibility. Do away with the "genius programmer" stereotypes, instead propagate the good ideals of tech like 
+  - hunger for acquiring and sharing knowledge,
+  - being nerdy = being unashamedly enthusiastic about things you love, use your enthusiasm to excite others,
+  - being optimistic about the future and using your skills to build that in the present.
 
 ## How we'll work:
 - These sessions are designed to be a tour of what's possible. We'll cover quite a lot of ground, but with not enough time to go into great detail, so I hope you'll understand all the topics but don't be discouraged if you can't recreate all the examples from scratch on your own! It takes practice.
@@ -25,8 +29,16 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 - JavaScript engine: Chrome "V8" ([more info](https://javascript.info/intro))
 - Download the files from the [p5.js website](https://p5js.org/download/)
 
-# 3. Hello World!
+# 3. Your first program(s)
+### Learning to draw
 1. Your first ellipse
 2. Explanation: Setup & Draw
 3. Coordinates
 4. Color
+5. `Exercise`: Match my images!
+
+### Go crazy
+1. Using randomness
+2. Adding user interaction
+3. Using loops
+4. `Exercise`: Uncovering Hello World
