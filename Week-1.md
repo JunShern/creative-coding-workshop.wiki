@@ -42,3 +42,6 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 2. Adding user interaction
 3. Using loops
 4. `Exercise`: Uncovering Hello World
+
+# 4. Feedback
+Please fill up the [feedback form](https://goo.gl/forms/haXxEKp9PKdRGRrw2) so that I can improve future sessions!
