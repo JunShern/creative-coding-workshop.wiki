@@ -27,9 +27,10 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 # 2. Your development environment
 - Editor: Visual Studio Code
 - JavaScript engine: Chrome "V8" ([more info](https://javascript.info/intro))
-- Download the files from the [p5.js website](https://p5js.org/download/)
 
 # 3. Your first program(s)
+Download the files from the [p5.js website](https://p5js.org/download/)
+
 ### Learning to draw
 1. Your first ellipse
 2. Explanation: Setup & Draw
