@@ -29,7 +29,10 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 - JavaScript engine: Chrome "V8" ([more info](https://javascript.info/intro))
 
 # 3. Your first program(s)
+
 Download the files from the [p5.js website](https://p5js.org/download/)
+
+Also useful: The [p5.js documentation](https://p5js.org/reference/)
 
 ### Learning to draw
 1. Your first ellipse
@@ -37,6 +40,12 @@ Download the files from the [p5.js website](https://p5js.org/download/)
 3. Coordinates
 4. Color
 5. `Exercise`: Match my images!
+
+![Exercise1](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week1/exercise1.png)
+
+![Exercise2](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week1/exercise2.png)
+
+![Exercise3](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week1/exercise3.png)
 
 ### Go crazy
 1. Using randomness
