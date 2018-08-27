@@ -36,14 +36,13 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 3. In the extracted folder, go into "empty_example" and open `index.html` with Google Chrome.
 4. This opens an empty tab in your browser; to add a program, edit the `sketch.js` file.
 
-Also useful: The [p5.js documentation](https://p5js.org/reference/)
-
 ### Learning to draw
 1. Your first ellipse
 2. Explanation: Setup & Draw
-3. Coordinates
-4. Color
-5. `Exercise`: Match my images!
+3. X-Y pixel coordinate system
+4. RGB color
+5. Using the [p5.js documentation](https://p5js.org/reference/)
+6. `Exercise`: Match my images!
 
 ![Exercise1](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week1/exercise1.png)
 
