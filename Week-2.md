@@ -20,7 +20,7 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
 
 ---
 
-# 2. More on Development Tools
+# 2. Development Environment
 ![chrome-dev-tools](https://developers.google.com/web/tools/chrome-devtools/console/images/message-stacking.png)
 _(Image source: https://developers.google.com/web/tools/chrome-devtools/console/)_
 
