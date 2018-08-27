@@ -30,7 +30,11 @@ The aim of this course is to get your hands dirty and wrench open the thick blac
 
 # 3. Your first program(s)
 
-Download the files from the [p5.js website](https://p5js.org/download/)
+### Running a basic program on the browser
+1. Download the "p5.js complete" files from the [p5.js website](https://p5js.org/download/)
+2. Extract the zipped file.
+3. In the extracted folder, go into "empty_example" and open `index.html` with Google Chrome.
+4. This opens an empty tab in your browser; to add a program, edit the `sketch.js` file.
 
 Also useful: The [p5.js documentation](https://p5js.org/reference/)
 
