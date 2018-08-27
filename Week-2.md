@@ -18,6 +18,9 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
   - Great textbook-style resource for JavaScript: [https://javascript.info/](https://javascript.info/)
   - Check out [The Coding Train](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) on YouTube, for loads of fun projects in the same genre as this course
 
+## Overview
+Take a peek at the overall structure of this course [here](https://github.com/JunShern/creative-coding-workshop/wiki)!
+
 ---
 
 # 2. Development Environment
