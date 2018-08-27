@@ -56,10 +56,25 @@ Also useful: The [p5.js documentation](https://p5js.org/reference/)
 - Always keep your code TIDY! 
 
 ## Variables
+- Declaring variables with `let` and `const` (also, why we don't use `var`)
+- Variable scope
+- Investigating types using `typeof`
+  - Number (includes Infinity, NaN)
+  - String (double quotes, single quotes, and backticks)
+  - Boolean
+  - Null
+  - Undefined
+  - Object
 
 ## Logic
+- If and Else
+- Comparison operators
+- Logical operators
 
 ## Functions
+- Input: Parameters / Arguments
+- Output: The `return` keyword
+- Good use of functions and good names of functions make code readable without needing comments!
 
 ---
 
