@@ -28,7 +28,7 @@ _(Image source: https://developers.google.com/web/tools/chrome-devtools/console/
 - JavaScript engine: Chrome "V8" ([more info](https://javascript.info/intro))
 
 ## Before we start
-- Quick note on organizing content
+- Quick note on organizing content: files, folders, libraries, directory structure
 
 ## Quick Primer: Shortcuts
 It's important (and empowering) to be on top of your tools! See [Keyboard Shortcuts](https://github.com/JunShern/creative-coding-workshop/wiki/Keyboard-Shortcuts).
