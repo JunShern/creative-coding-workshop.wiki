@@ -1,5 +1,6 @@
 ## Windows shortcuts
 Text
+- `Ctrl + Z` to undo
 - `Ctrl + C` to copy
 - `Ctrl + X` to cut
 - `Ctrl + V` to paste
@@ -18,6 +19,7 @@ Chrome:
 - `Ctrl + Shift + J` to open the Developer Console
 
 VS Code: 
+- `Tab` to autocomplete
 - `Ctrl + H` to replace a word(s)
 - `Ctrl + Shift + Up/Down` to multi-line edit
 - `Ctrl + /` to comment or uncomment
