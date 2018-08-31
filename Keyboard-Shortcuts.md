@@ -20,10 +20,11 @@ Chrome:
 
 VS Code: 
 - `Tab` to autocomplete
-- `Ctrl + H` to replace a word(s)
-- `Ctrl + Shift + Up/Down` to multi-line edit
 - `Ctrl + /` to comment or uncomment
 - `Tab` to indent, `Shift + Tab` to dedent
+- `Shift + Alt + F` to format the document
+- `Ctrl + H` to replace a word(s)
+- `Ctrl + Shift + Up/Down` to multi-line edit
 - `Ctrl + Shift + P` to pull up the command menu
 - [How to view/customize VS Code shortcuts](https://code.visualstudio.com/docs/getstarted/keybindings)
 
