@@ -2,62 +2,172 @@
 ![javascript-gif](https://cdn-images-1.medium.com/max/2000/1*OF0xEMkWBv-69zvmNs6RDQ.gif)
 _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-techniques-fef16cdbc7fe)_
 
-## Top tips
-1. **Don't get comfortable.** JavaScript is constantly changing - as is most of computing in general. Don't get too attached to one programming language or one way of doing things - always be learning and looking for better ways to do things. One day programming will be obsolete, and that's a good thing because it means that something better has replaced it. 
-2. **Experiment and explore.** Don't ask _what will happen if I do this?_ Try it, break it, and understand it! "move fast and break things"
-3. **Stand on the shoulders of giants ...** When you're stuck on a problem, look online. 90% of the time, others have faced the same problem and shared their solutions online. Don't be afraid to reuse code (but don't steal, always give credit!), nobody makes anything all by themselves.
-4. **... then offer your shoulder.** Share what you make. If you've made a tool that is helpful to yourself, it's very likely that it'll be useful to someone else!
-5. **Don't be a genius.** With great power comes great responsibility. Do away with the "genius programmer" stereotypes, instead propagate the good ideals of tech like 
-  - hunger for acquiring and sharing knowledge,
-  - be nerdy = be unashamedly enthusiastic about things you love, use your enthusiasm to excite others,
-  - be optimistic about the future and use your skills to build that in the present.
-
-## How we'll work
-- These sessions are designed to be a tour of what's possible. We'll cover quite a lot of ground, but with not enough time to go into great detail, so I hope you'll understand all the topics but don't be discouraged if you can't recreate all the examples from scratch on your own! It takes practice.
-- Recommend following a book or online tutorial to supplement the workshops: 
-  - Great textbook-style resource for JavaScript: [https://javascript.info/](https://javascript.info/)
-  - Check out [The Coding Train](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) on YouTube, for loads of fun projects in the same genre as this course
-
-## Overview
-Take a peek at the overall structure of this course [here](https://github.com/JunShern/creative-coding-workshop/wiki)!
+## Recap: Last Week
+- Variable types
+- Logical operations
 
 ---
 
 # 2. Development Environment
-![chrome-dev-tools](https://developers.google.com/web/tools/chrome-devtools/console/images/message-stacking.png)
-_(Image source: https://developers.google.com/web/tools/chrome-devtools/console/)_
 
-## New Addition: Shortcuts
+## New Shortcuts
 - Look at `Format Document`!!! (See [Keyboard Shortcuts](https://github.com/JunShern/creative-coding-workshop/wiki/Keyboard-Shortcuts) for more)
 
 ---
 
 # 3. Main Content
-![code](http://mediad.publicbroadcasting.net/p/wamc/files/styles/x_large/public/201612/code.jpg)
-_(Image source: http://www.wamc.org/post/jesse-feiler-writing-code)_
 
 If necessary, download the files from the [p5.js website](https://p5js.org/download/)
 
 Also useful: The [p5.js documentation](https://p5js.org/reference/)
 
-## Functions
+## [Loops](https://javascript.info/while-for)
+- `while` loop
+```javascript
+let i = 0;
+while (i < 10) {
+  console.log(i);
+  i++; // Shorthand for i = i + 1
+}
+```
+- `for` loop
+```javascript
+for (let i = 0; i < 10; i++) {
+  console.log(i);
+}
+```
+
+### Exercise
+
+Write a for-loop that counts from 0 to 99, printing each number to the console.
+
+Expected output:
+```
+0
+1
+2
+3
+4
+/// And so on...
+```
+
+### Exercise
+Write a for-loop that counts from 100 to 1, printing each number to the console and stating whether the number is an even number or an odd number.
+
+Expected output:
+```
+100
+even
+99
+odd
+98
+even
+97
+odd
+/// And so on...
+```
+
+### Exercise (Challenge)
+
+![checkerboard](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week3_exercise_loops/checkerboard.png)
+
+Write a program that uses nested for-loops to produce the above pattern. Nested for-loops are for-loops that sit inside one another, _for_ example:
+
+```javascript
+for (let i = 0; i < 5; i++) {
+  for (let j = 0; j < 5; j++) {
+    console.log(i, j);
+  }
+}
+```
+
+## [Arrays](https://javascript.info/array)
+```javascript
+let myArray = [15, "Jun Shern", true, -0.327];
+```
+- Used to store lists of values
+- Index notation, start counting from 0 (eg. `arr[0]`)
+- Array.length
+- Array.push(newElement)
+
+### Exercise
+Count the number of times the number "3" appears in the following array:
+
+```javascript
+let arr = [7, 3, 1, 9, 9, 9, 0, 2, 5, 7, 9, 0, 3, 8, 6, 7, 1, 2, 1, 7, 4, 1, 4, 2, 6, 3, 2, 1, 2, 9, 2, 7, 2, 2, 1, 0, 9, 5, 3, 3, 9, 1, 2, 2, 6, 6, 3, 8, 5, 3, 3, 2, 7, 9, 9, 2, 1, 7, 8, 9, 6, 10, 9, 7, 7, 6, 7, 10, 9, 1, 5, 3, 0, 6, 5, 8, 2, 7, 9, 5, 1, 1, 1, 9, 6, 3, 10, 9, 0, 2, 5, 6, 1, 4, 1, 2, 4, 3, 7, 3];
+```
+
+Expected answer:
+```
+11
+```
+
+### Exercise
+Using the same array as before, increment all numbers in the array by 1, and then count the number of odd numbers.
+
+Expected answer:
+```
+40
+```
+
+
+### Exercise
+- Create an array called `xPosArray`, containing `NUM_BALLS` numbers between (0, width).
+- Create an array called `yPosArray`, containing `NUM_BALLS` numbers between (0, height).
+
+```
+
+```
+
+
+## [Functions](https://javascript.info/function-basics)
 - Input: Parameters / Arguments
 - Output: The `return` keyword
 - Good use of functions and good names of functions make code readable without needing comments!
 
-## Loops
-- `for` loop
-- `while` loop
+```javascript
+// We make functions that do useful things for us
+function fillRandom() {
+  fill(random(255), random(255), random(255));
+  return // No need to return anything
+}
+```
 
-## Objects
+### Exercise
+Create a function that 
+```
+function fillRandom() {
+  fill(random(255), random(255), random(255));
+  return // No need to return anything
+}
+```
 
-## Classes
+### Exercise 3.1
+![distance](http://1.bp.blogspot.com/-avaaWbuytnQ/Tat50Ml6b8I/AAAAAAAAAE0/xWsqdnhTF74/s1600/distance+formula2.jpg)
+_(Image source: http://mymatheureka.blogspot.com/2011/04/distance-formularevealed.html)_
+
+Write a function that calculates the distance between two 2D points. Start with the following template:
+
+```javascript
+function calcDistance(x1, y1, x2, y2) {
+  return 0 // This is wrong, change this!
+}
+```
+
+Check the correctness of your distance function by running it in the developer console, eg.
+```javascript
+calcDistance(0, 3, 4, 0)
+// Expected answer: 5
+```
+
+## [Objects](https://javascript.info/object)
+- Used to store labeled collections of variables
+- Can store functions, used for Object-Oriented Programming
+- Self-refer using the `this` keyword
 
 ---
 
-# 4. Project: Voice-controlled Pong
-![pong](https://teachingkidstocode.io/wp-content/uploads/2017/08/Pong-1920x1200-31.jpg)
-_(Image source: https://teachingkidstocode.io/sphero-pong/)_
+# 4. Project: 
 
 ---
 
