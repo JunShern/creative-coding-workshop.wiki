@@ -110,15 +110,45 @@ Expected answer:
 40
 ```
 
+### Exercise
+- Create an array containing all multiples of 3 below 1000.
+
+Expected answer:
+```
+[3, 6, 9, 12, 15, 18, 21, 24, 27, ..., 996, 999]
+```
 
 ### Exercise
-- Create an array called `xPosArray`, containing `NUM_BALLS` numbers between (0, width).
-- Create an array called `yPosArray`, containing `NUM_BALLS` numbers between (0, height).
+- Create an array called `xposArray`, containing `NUM_BALLS` numbers between (0, width).
+- Create an array called `yposArray`, containing `NUM_BALLS` numbers between (0, height).
+- For every pair of coordinates, draw an ellipse
+- For every pair of coordinates, add a random number between (-5, 5) to the coordinates
 
+You can use the following template:
+
+```javascript
+const NUM_BALLS = 100;
+let xposArray = [];
+let yposArray = [];
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  // Populate arrays
+  // DO SOMETHING HERE
+}
+
+function draw() {
+  background(30, 10);
+  fill(255);
+  // For every pair of coordinates, draw an ellipse
+  // DO SOMETHING HERE
+
+  // For every pair of coordinates, add a random number between (-5, 5) to the coordinates
+  // DO SOMETHING HERE
+}
 ```
 
-```
-
+Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week3_exercise_arrays/)
 
 ## [Functions](https://javascript.info/function-basics)
 - Input: Parameters / Arguments
@@ -159,11 +189,6 @@ Check the correctness of your distance function by running it in the developer c
 calcDistance(0, 3, 4, 0)
 // Expected answer: 5
 ```
-
-## [Objects](https://javascript.info/object)
-- Used to store labeled collections of variables
-- Can store functions, used for Object-Oriented Programming
-- Self-refer using the `this` keyword
 
 ---
 
