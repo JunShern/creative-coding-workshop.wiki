@@ -37,7 +37,7 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-### Exercise
+### Exercise 3.1
 
 Write a for-loop that counts from 0 to 99, printing each number to the console.
 
@@ -51,7 +51,7 @@ Expected output:
 /// And so on...
 ```
 
-### Exercise
+### Exercise 3.2
 Write a for-loop that counts from 100 to 1, printing each number to the console and stating whether the number is an even number or an odd number.
 
 Expected output:
@@ -67,7 +67,7 @@ odd
 /// And so on...
 ```
 
-### Exercise (Challenge)
+### Exercise 3.3 (Challenge)
 
 ![checkerboard](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week3_exercise_loops/checkerboard.png)
 
@@ -90,7 +90,7 @@ let myArray = [15, "Jun Shern", true, -0.327];
 - Array.length
 - Array.push(newElement)
 
-### Exercise
+### Exercise 3.4
 Count the number of times the number "3" appears in the following array:
 
 ```javascript
@@ -102,7 +102,7 @@ Expected answer:
 11
 ```
 
-### Exercise
+### Exercise 3.5
 Using the same array as before, increment all numbers in the array by 1, and then count the number of odd numbers.
 
 Expected answer:
@@ -110,7 +110,7 @@ Expected answer:
 40
 ```
 
-### Exercise
+### Exercise 3.6
 - Create an array containing all multiples of 3 below 1000.
 
 Expected answer:
@@ -118,7 +118,7 @@ Expected answer:
 [3, 6, 9, 12, 15, 18, 21, 24, 27, ..., 996, 999]
 ```
 
-### Exercise
+### Exercise 3.7
 - Create an array called `xposArray`, containing `NUM_BALLS` numbers between (0, width).
 - Create an array called `yposArray`, containing `NUM_BALLS` numbers between (0, height).
 - For every pair of coordinates, draw an ellipse
@@ -163,16 +163,25 @@ function fillRandom() {
 }
 ```
 
-### Exercise
-Create a function that 
-```
-function fillRandom() {
-  fill(random(255), random(255), random(255));
-  return // No need to return anything
+### Exercise 3.8
+Create a function `calcMean` that takes as input an array of numbers, and returns the mean-average value of those numbers.
+
+```javascript
+function calcMean(/* TO-DO */) {
+  // TO-DO
 }
 ```
 
-### Exercise 3.1
+Example usage:
+
+```javascript
+let numbers = [10, 13, 14, 22, 51, 100, 73, -123, 0];
+let mean = calcMean(numbers);
+console.log(mean);
+// Expected output: 17.77777777777778
+```
+
+### Exercise 3.9
 ![distance](http://1.bp.blogspot.com/-avaaWbuytnQ/Tat50Ml6b8I/AAAAAAAAAE0/xWsqdnhTF74/s1600/distance+formula2.jpg)
 _(Image source: http://mymatheureka.blogspot.com/2011/04/distance-formularevealed.html)_
 
@@ -184,7 +193,8 @@ function calcDistance(x1, y1, x2, y2) {
 }
 ```
 
-Check the correctness of your distance function by running it in the developer console, eg.
+Example usage:
+
 ```javascript
 calcDistance(0, 3, 4, 0)
 // Expected answer: 5
@@ -192,7 +202,54 @@ calcDistance(0, 3, 4, 0)
 
 ---
 
-# 4. Project: 
+# 4. Project: [Network](https://junshern.github.io/creative-coding-workshop/week3)
+
+This week's project is to create an array of bouncing balls, with a link created between each pair of balls which are closer to each other than a certain distance threshold. The final program might look something like [this](https://junshern.github.io/creative-coding-workshop/week3).
+
+Begin with the following template:
+
+```javascript
+const NUM_DOTS = 100;
+const LINK_THRESHOLD = 200;
+let xposArray = [];
+let yposArray = [];
+let xdirArray = [];
+let ydirArray = [];
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  // Populate all arrays
+  for (let i = 0; i < NUM_DOTS; i++) {
+    // TO-DO: Add random x-location (0, width) to xposArray
+    // TO-DO: Add a random y-location (0, height) to yposArray
+    // TO-DO: Add a random x-direction (-1, 1) to xdirArray
+    // TO-DO: Add a random y-direction (-1, 1) to ydirArray
+  }
+}
+
+function draw() {
+  background(30);
+  // For each ball
+  for (let i = 0; i < xposArray.length; i++) {
+    // TO-DO: Check distance against all other balls
+
+    // TO-DO: Update position of this ball
+
+    // TO-DO: If the ball has hit the borders, bounce
+  }
+}
+
+function calcDistance(x1, y1, x2, y2) {
+  let dist = sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2);
+  return dist;
+}
+```
+
+Make sure you get the main features of the program working, then go crazy and have fun with it! Some ideas for extensions:
+- Set the color of each link according to the distance between the linked pair
+- Give each ball a different starting velocity
+- Try changing the number of balls, or the link threshold!
+- Turn it into a game (?!)
 
 ---
 
