@@ -53,7 +53,7 @@ Also useful: The [p5.js documentation](https://p5js.org/reference/)
   - Undefined
   - Object
 
-### Exercise 1
+### Exercise 2.1
 Open the developer console and try to create one variable for each of the [types](https://javascript.info/types) that we have seen.
 
 Example:
@@ -63,7 +63,7 @@ typeof numVar
 // Expected output: Number
 ```
 
-### Exercise 2
+### Exercise 2.2
 
 ```javascript
 function setup() {
@@ -117,7 +117,7 @@ function draw() {
 - Comparison operators `===`, `!==`, `<`, `>`, `<=`, `>=`
 - Logical operators `||` (OR) and `&&` (AND)
 
-### Exercise 3
+### Exercise 2.3
 
 Read the following program, and try to guess what it does.
 
@@ -134,7 +134,7 @@ if (yourName === "Balrog") {
 
 Once you are ready, copy and paste the program into the developer console and answer the question such that you are allowed to pass ("Pass quickly, halfling!").
 
-### Exercise 4
+### Exercise 2.4
 The following program checks whether a given number, `num`, is larger than 10.
 
 ```javascript
@@ -149,7 +149,7 @@ if (condition) {
 
 Modify the boolean variable `condition` such that the condition is true when `num` is both greater than 10 AND smaller than 50.
 
-### Exercise 5
+### Exercise 2.5
 The following program animates a ball starting in the middle of the canvas, moving it towards the right of the screen until it leaves our view.
 
 ```javascript
