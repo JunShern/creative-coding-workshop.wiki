@@ -119,6 +119,35 @@ Expected answer:
 ```
 
 ### Exercise 3.7
+- Create an array called `arr`, containing 100 numbers between (0, height).
+- Plot each value in that array as a bar on the screen.
+
+You can use the following template:
+
+```javascript
+
+const NUM_VALS = 50;
+let arr = [];
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  // Populate arrays using arr.push(NEW_VALUE)
+  // TO-DO
+}
+
+function draw() {
+  background(255);
+  fill(0);
+  let barWidth = width / NUM_VALS;
+  // For each value in the array, draw a rect
+  // TO-DO
+}
+```
+
+Example output:
+![barplot](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week3/bars.png)
+
+### Exercise 3.8 (Challenge)
 - Create an array called `xposArray`, containing `NUM_BALLS` numbers between (0, width).
 - Create an array called `yposArray`, containing `NUM_BALLS` numbers between (0, height).
 - For every pair of coordinates, draw an ellipse
@@ -163,7 +192,7 @@ function fillRandom() {
 }
 ```
 
-### Exercise 3.8
+### Exercise 3.9
 Create a function `calcMean` that takes as input an array of numbers, and returns the mean-average value of those numbers.
 
 ```javascript
@@ -181,7 +210,7 @@ console.log(mean);
 // Expected output: 17.77777777777778
 ```
 
-### Exercise 3.9
+### Exercise 3.10
 ![distance](http://1.bp.blogspot.com/-avaaWbuytnQ/Tat50Ml6b8I/AAAAAAAAAE0/xWsqdnhTF74/s1600/distance+formula2.jpg)
 _(Image source: http://mymatheureka.blogspot.com/2011/04/distance-formularevealed.html)_
 
