@@ -119,7 +119,7 @@ Expected answer:
 ```
 
 ### Exercise 3.7
-- Create an array called `arr`, containing 100 numbers between (0, height).
+- Create an array called `arr`, containing random 100 numbers between (0, height).
 - Plot each value in that array as a bar on the screen.
 
 You can use the following template:
