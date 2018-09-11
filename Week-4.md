@@ -26,6 +26,14 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
 ```
 - The purpose of using tags is to **label content** so that the browser knows what to do with each piece of content. For example, page headers are given header `<h1>` tags and paragraphs are given paragraph `<p>` tags. To build a website, we essentially write out all the content we want to display in tags, and the browser renders the content according to their respective tags.
 - Syntax: HTML tags normally come in pairs of opening `<tag>` and closing `</tag>` tags! (There are special exceptions, like the `<img>` tags and `<!--Comments-->`)
+- HTML tags can also have additional **attributes**, which set additional properties or information about that particular element. For example, we can assign tags an **ID**, which will be useful later when we want to use JavaScript or CSS to interact with that particular element.
+
+```html
+<div id="main-content">
+...
+</div>
+```
+
 - [Cheatsheet](http://www.simplehtmlguide.com/cheatsheet.php)
 
 ### Exercise 4.1
@@ -93,7 +101,10 @@ Example HTML `<head>` section:
 ## HTML + JavaScript + [CSS (Cascading Style Sheets)](http://www.htmldog.com/guides/css/beginner/)
 - Like HTML, CSS is not a programming language. CSS is simply a set of rules we declare, to tell the browser how we want our website to look.
 - To change the appearance of an element on our website, we need two things: 
-  - A `selector`: Tells the browser which elements we want to change the style of
+  - A `selector`: Tells the browser which elements we want to change the style of. Selectors can be based on either:
+    - Tag names: `div { ... }`
+    - Class names: `.brown-div { ... }`
+    - ID names: `#unique-div { ... }`
   - A `property: value` pair: Tells the browser which property we want to change, and what value to change it to.
 - For example, the following CSS rule sets the background color of the `<body>` element to green:
 ```css
