@@ -196,6 +196,8 @@ top: 0;
 z-index: -1;
 ```
 
+Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week4_exercise_css)
+
 ---
 
 # 4. Project: [Your Own Website](https://junshern.github.io/creative-coding-workshop/week4)
