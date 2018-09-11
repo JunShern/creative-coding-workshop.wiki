@@ -70,9 +70,11 @@ Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week
 ### Exercise 4.4
 Add a JavaScript program to your website which delivers a popup message to the user every time the site loads. You can use the following JavaScript function to create a popup message:
 
-```
+```javascript
 alert("Hello!");
 ```
+
+Example output: [Here](https://junshern.github.io/creative-coding-workshop/week4_exercise_alert)
 
 ### Exercise 4.5
 Similarly, we can add a p5.js sketch to our website by including the `sketch.js` file. However, p5.js sketches **depend** on the p5.js source files, which we need to include before including `sketch.js`.
