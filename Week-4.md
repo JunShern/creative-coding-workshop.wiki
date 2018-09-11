@@ -120,7 +120,7 @@ Example output:
 ![wiki_recolored](https://raw.githubusercontent.com/JunShern/creative-coding-workshop/master/week4/wiki_recolored.png)
 
 ### Exercise 4.7
-Start with the HTML file give below, and create a `style.css` file which applies CSS selectors and properties to 
+Start with the HTML file given below, and create a `style.css` file which applies CSS selectors and properties to 
 - Set the body background color to black
 - Set the body font color to white
 - Set the body font family to sans-serif
