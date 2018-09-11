@@ -25,7 +25,11 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
 ```
 - The purpose of using tags is to **label content** so that the browser knows what to do with each piece of content. For example, page headers are given header `<h1>` tags and paragraphs are given paragraph `<p>` tags. To build a website, we essentially write out all the content we want to display in tags, and the browser renders the content according to their respective tags.
 - Syntax: HTML tags normally come in pairs of opening `<tag>` and closing `</tag>` tags! (There are special exceptions, like the `<img>` tags and `<!--Comments-->`)
-- Anatomy of a basic HTML page
+- [Cheatsheet](http://www.simplehtmlguide.com/cheatsheet.php)
+
+### Exercise 4.1
+Create a new `index.html` file on your computer and paste the following code in! Open the file in Chrome to see your first (local) website!
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -42,13 +46,16 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
 
 </html>
 ```
-- [Cheatsheet](http://www.simplehtmlguide.com/cheatsheet.php)
-
-### Exercise 4.1
-Create a new `index.html` file on your computer and paste the following code in! Open the file in Chrome to see your first (local) website!
 
 ### Exercise 4.2
-Use Google to find out how to italicize the text in your website. Continue editing the same file, and try to build a website that looks like this.
+Use Google to find out how to _italicize the text in your website_. Try it out on the same file as before.
+
+### Exercise 4.3
+![doge-sunglasses](https://ih0.redbubble.net/image.407032251.6292/ap,550x550,12x12,1,transparent,t.u2.png)
+
+Save the above image (or any other image you want to use) to the same folder as your `index.html`, and use Google to find out how to add the picture to your website.
+
+Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week4_exercise_html/)
 
 ## [CSS]
 
