@@ -179,56 +179,6 @@ function draw() {
 
 Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week3_exercise_arrays/)
 
-## [Functions](https://javascript.info/function-basics)
-- Input: Parameters / Arguments
-- Output: The `return` keyword
-- Good use of functions and good names of functions make code readable without needing comments!
-
-```javascript
-// We make functions that do useful things for us
-function fillRandom() {
-  fill(random(255), random(255), random(255));
-  return // No need to return anything
-}
-```
-
-### Exercise 3.9
-Create a function `calcMean` that takes as input an array of numbers, and returns the mean-average value of those numbers.
-
-```javascript
-function calcMean(/* TO-DO */) {
-  // TO-DO
-}
-```
-
-Example usage:
-
-```javascript
-let numbers = [10, 13, 14, 22, 51, 100, 73, -123, 0];
-let mean = calcMean(numbers);
-console.log(mean);
-// Expected output: 17.77777777777778
-```
-
-### Exercise 3.10
-![distance](http://1.bp.blogspot.com/-avaaWbuytnQ/Tat50Ml6b8I/AAAAAAAAAE0/xWsqdnhTF74/s1600/distance+formula2.jpg)
-_(Image source: http://mymatheureka.blogspot.com/2011/04/distance-formularevealed.html)_
-
-Write a function that calculates the distance between two 2D points. Start with the following template:
-
-```javascript
-function calcDistance(x1, y1, x2, y2) {
-  return 0 // This is wrong, change this!
-}
-```
-
-Example usage:
-
-```javascript
-calcDistance(0, 3, 4, 0)
-// Expected answer: 5
-```
-
 ---
 
 # 4. Project: [Network](https://junshern.github.io/creative-coding-workshop/week3)
