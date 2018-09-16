@@ -32,6 +32,19 @@ console.log(ball.diameter); // A shorter alternative
 
 ### Exercise 5.1
 
+### Exercise 5.2
+When object properties are created dynamically, we cannot always know which properties exist and which do not.
+
+Use Google to find out how to check if an object's property exists or not.
+
+### Exercise 5.3
+Early versions of autocomplete software used something called a Markov Chain to 
+
+Start with the following code:
+
+```javascript
+```
+
 ## GitHub and Hosting Your Website
 
 ---
