@@ -52,6 +52,11 @@ console.log(user);
 ### Exercise 5.2
 Create a function `credentialsMatch` that takes as input two different `user` objects, and returns `true` if their `username` and `password` properties are the same, otherwise `false`.
 
+```
+function credentialsMatch(user1, user2) {
+  // TO-DO: compare user1 and user2, and return true or false
+}
+
 Example output:
 
 ```js
@@ -60,12 +65,39 @@ let user2 = {username: "junshern", password: "cba123"};
 
 console.log(credentialsMatch(user1, user2));
 // -> false
+console.log(credentialsMatch(user1, user1));
+// -> true
 ```
 
 ### Exercise 5.3
-In Week 3's challenge, we used arrays to handle 
+When object properties are created dynamically, we cannot always know which properties exist and which do not. (For a concrete example of when this might be useful, check out the next exercise!)
 
-Because we need to keep track of four properties for each ball, we used four arrays to represent this data:
+Use Google to find out how to check if an object's property exists or not, and complete the following function:
+
+```js
+function propertyExists(object, property) {
+  if (/* TO-DO */) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+
+Expected output:
+
+```js
+let myObject = {
+  name: "Hello"
+}
+console.log(propertyExists(myObject, "name"));
+// -> true
+console.log(propertyExists(myObject, "nama"));
+// -> false
+```
+
+### Exercise 5.4 (Challenge)
+In Week 3's [Network](https://junshern.github.io/creative-coding-workshop/week3) project, we used arrays to keep track of many balls bouncing across the screen. Because there are four properties for each ball, we used four arrays to represent this data:
 
 ```js
 let xposArray = [10, 150, 70, ...];
@@ -74,7 +106,7 @@ let xdirArray = [0.5, 0.3, -0.2, ...];
 let ydirArray = [-0.5, 0.8, 0.1, ...];
 ```
 
-However, this can get quite cumbersome to handle especially if we have many more properties. A cleaner way to do this would be to use just a single array, and have each element in the array be an object that holds all four properties. For example, the above four arrays can be equivalently represented using:
+However, it can be quite cumbersome to handle all these arrays especially if we have many more properties. A cleaner way to do this would be to use just a single array, and have each element in the array be an object that holds all four properties. For example, the above four arrays can be equivalently represented using:
 
 ```js
 let ballArray = [
@@ -85,9 +117,9 @@ let ballArray = [
 ]
 ```
 
-Which is easier to manage and think about, since it each ball is treated individually as its own object.
+Which is easier to manage and think about, since each ball is treated individually as its own object.
 
-Recreate [Week 3's Network challenge](https://junshern.github.io/creative-coding-workshop/week3) using this new array-of-objects representation:
+Recreate Week 3's [Network](https://junshern.github.io/creative-coding-workshop/week3) project using this new array-of-objects representation. You can start with the following template:
 
 ```js
 const NUM_DOTS = 100;
@@ -130,35 +162,19 @@ function calcDistance(ball1, ball2) {
 }
 ```
 
-### Exercise 5.4 (Challenge)
-When object properties are created dynamically, we cannot always know which properties exist and which do not. (For a concrete example of when this might be useful, check out the next exercise!)
+## GitHub and Hosting Your Website
+1. Create an account on [GitHub](https://github.com/)
+2. `New repository`: Create a new repository (make sure to check YES for "Initialize this repository with a README")
+3. Make sure that your website is working locally (just open the index.html file on Chrome as usual) before proceeding to the next step.
+4. `Upload files`: Upload your website files to the repository, making sure that your `index.html` file is on the top-level of your repository (not inside a sub-folder).
+5. `Settings`: Scroll down to GitHub Pages, and under Source, select `master branch`.
+6. Wait for your site to be published!
 
-Use Google to find out how to check if an object's property exists or not, and complete the following function:
+---
 
-```js
-function propertyExists(object, property) {
-  if (/* TO-DO */) {
-    return true;
-  } else {
-    return false;
-  }
-}
-```
+# 4. Project: [Markov Generator](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/)
 
-Expected output:
-
-```js
-let myObject = {
-  name: "Hello"
-}
-console.log(propertyExists(myObject, "name"));
-// -> true
-console.log(propertyExists(myObject, "nama"));
-// -> false
-```
-
-### Exercise 5.5 (Challenge)
-This is a tough challenge, but so worth it! Take a peek at what we'll be creating in this exercise [HERE](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/).
+This is a tough project, but so worth it! Take a peek at what we'll be creating in this exercise [HERE](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/).
 
 Early versions of autocomplete software used something called a Markov Chain to predict sequences of text based on a previous body of training text. The idea behind a basic text-generating Markov Chain is simple. Consider the following text which can be used as training data for the Markov Chain:
 
@@ -239,26 +255,26 @@ That's all - just put together the two parts and you're done! Feel free to try o
 
 Example output: [Here](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/)
 
-## GitHub and Hosting Your Website
-1. Create an account on [GitHub](https://github.com/)
-2. `New repository`: Create a new repository (make sure to check YES for "Initialize this repository with a README")
-3. `Upload files`: Upload your website files to the repository, making sure that your `index.html` file is on the top-level of your repository (not inside a sub-folder).
-4. `Settings`: Scroll down to GitHub Pages, and under Source, select `master branch`.
-5. Wait for your site to be published!
+# 5. Next Week: Capstone Project
 
----
+Next week is our final week, and it is the culmination of everything we've learnt. We will learn a bit about how to get real data into our applications, 
 
-# 4. Project: [Preparation: Capstone Project](https://junshern.github.io/creative-coding-workshop/week6)
+Your task: _Create a web project of your own choice. This can be interactive art, a game, a landing page, a data visualization page, or anything you can dream of._
 
-Inspiration:
-- Next week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
-- [p5.js Examples](https://p5js.org/examples/)
-- [Explorable Explanations](https://explorabl.es/)
-- [Algorithmic Music Composition with p5.js](https://junshern.github.io/algorithmic-music-tutorial/)
+Guidelines:
+- To be hosted on GitHub Pages (it must be a **static site** - does not retain information between sessions)
+- I would love to show-off your projects on the course website and/or social media, to show the world what you've accomplished in just 6 weeks! If you don't want this happening, just let me know. :) 
 
 Datasets:
 - [Open Data (Malaysia)](https://www.dosm.gov.my/v1/index.php?r=column3/accordion&menu_id=aHhRYUpWS3B4VXlYaVBOeUF0WFpWUT09)
 - [Kaggle datasets](https://www.kaggle.com/datasets)
+
+Inspiration:
+- Next week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
+- [Explorable Explanations](https://explorabl.es/)
+- [p5.js Examples](https://p5js.org/examples/)
+- [The Coding Train YouTube channel](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
+- [Algorithmic Music Composition with p5.js](https://junshern.github.io/algorithmic-music-tutorial/)
 
 ---
 
