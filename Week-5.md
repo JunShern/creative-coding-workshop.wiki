@@ -50,15 +50,16 @@ console.log(user);
 ```
 
 ### Exercise 5.2
-Create a function `checkMatching` that compares two different `user` objects to see if their `username` and `password` properties are the same. If 
+Create a function `credentialsMatch` that takes as input two different `user` objects, and returns `true` if their `username` and `password` properties are the same, otherwise `false`.
 
 Example output:
 
 ```js
 let user1 = {username: "junshern", password: "abc123"};
-let user2 = {username: "
+let user2 = {username: "junshern", password: "cba123"};
 
-if (
+console.log(credentialsMatch(user1, user2));
+// -> false
 ```
 
 ### Exercise 5.3
@@ -66,7 +67,7 @@ In Week 3's challenge, we used arrays to handle
 
 Because we need to keep track of four properties for each ball, we used four arrays to represent this data:
 
-```
+```js
 let xposArray = [10, 150, 70, ...];
 let yposArray = [20, 40, 30, ...];
 let xdirArray = [0.5, 0.3, -0.2, ...];
@@ -75,7 +76,7 @@ let ydirArray = [-0.5, 0.8, 0.1, ...];
 
 However, this can get quite cumbersome to handle especially if we have many more properties. A cleaner way to do this would be to use just a single array, and have each element in the array be an object that holds all four properties. For example, the above four arrays can be equivalently represented using:
 
-```javascript
+```js
 let ballArray = [
   { xpos: 10, ypos: 20, xdir: 0.5, ydir: -0.5 },
   { xpos: 150, ypos: 40, xdir: 0.3, ydir: 0.8 },
@@ -84,11 +85,11 @@ let ballArray = [
 ]
 ```
 
-Which is easier to manage and think about, since it separates each ball individually as its own object.
+Which is easier to manage and think about, since it each ball is treated individually as its own object.
 
 Recreate [Week 3's Network challenge](https://junshern.github.io/creative-coding-workshop/week3) using this new array-of-objects representation:
 
-```javascript
+```js
 const NUM_DOTS = 100;
 const LINK_THRESHOLD = 200;
 let ballArray = [];
@@ -123,34 +124,141 @@ function draw() {
   }
 }
 
-function calcDistance(x1, y1, x2, y2) {
-  let dist = sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2);
+function calcDistance(ball1, ball2) {
+  let dist = sqrt((ball1.xpos - ball2.xpos) ** 2 + (ball1.ypos - ball2.ypos) ** 2);
   return dist;
 }
 ```
 
-### Exercise 5.2
-When object properties are created dynamically, we cannot always know which properties exist and which do not.
+### Exercise 5.4 (Challenge)
+When object properties are created dynamically, we cannot always know which properties exist and which do not. (For a concrete example of when this might be useful, check out the next exercise!)
 
-Use Google to find out how to check if an object's property exists or not.
+Use Google to find out how to check if an object's property exists or not, and complete the following function:
 
-### Exercise 5.3
-Early versions of autocomplete software used something called a Markov Chain to 
-
-Start with the following code:
-
-```javascript
+```js
+function propertyExists(object, property) {
+  if (/* TO-DO */) {
+    return true;
+  } else {
+    return false;
+  }
+}
 ```
 
+Expected output:
+
+```js
+let myObject = {
+  name: "Hello"
+}
+console.log(propertyExists(myObject, "name"));
+// -> true
+console.log(propertyExists(myObject, "nama"));
+// -> false
+```
+
+### Exercise 5.5 (Challenge)
+This is a tough challenge, but so worth it! Take a peek at what we'll be creating in this exercise [HERE](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/).
+
+Early versions of autocomplete software used something called a Markov Chain to predict sequences of text based on a previous body of training text. The idea behind a basic text-generating Markov Chain is simple. Consider the following text which can be used as training data for the Markov Chain:
+
+```js
+let trainingText = "you think you own whatever land you land on the Earth is just a dead thing you can claim but I know every rock and tree and creature has a life has a spirit has a name"
+```
+
+We can model the text by simply keeping track of each unique word along with a list of all their possible next-words. For example, by tracing the text word-by-word we can manually create an object to represent this:
+
+```js
+let markovModel = {
+  "you": ["think", "own", "land", "can"],
+  "think": ["you"],
+  "own": ["whatever"],
+  "whatever": ["land"],
+  "land": ["you", "on"],
+  ...
+}
+```
+
+To train the Markov model, we need to write a function that returns a `markovModel` object like the one above, given an input string of text. Use the following skeleton to help you:
+
+```js
+function createModel(trainingText) {
+  let markovModel = {};
+  let arrayOfWords = trainingText.split(" ");
+  for (let i = 0; i < arrayOfWords.length - 1; i++) {
+    let word = arrayOfWords[i];
+    let nextWord = arrayOfWords[i + 1];
+
+    // If word is not an existing property of markovModel, 
+    // create a new property `word` whose value is a list containing `nextWord`
+
+    // Else, push nextWord onto the existing list of next-words
+  }
+  return(markovModel);
+}
+
+let trainingText = "you think you own whatever land you land on the Earth is just a dead thing you can claim but I know every rock and tree and creature has a life has a spirit has a name"
+let markovModel = createModel(trainingText);
+console.log(markovModel);
+```
+
+If you completed the previous step, you should now have a `markovModel` object which looks like the one we wrote out manually just now.
+
+Now, we get to the fun part: Generating text. Generating content from a Markov model is simple; we simply start from any word in the text, and randomly transition to any of its possible next-words to generate a new(-ish) sequence of words.
+
+For example, if we begin with `"you"`, the next-generated word is randomly chosen from any of `["think", "own", "land", "can"]`. If the chosen next-word is `"land"`, the next possible word might be `"on"`. And then the next possible word might be `"the"`. And so on, until the chain reaches a word which has no next-words or until you ask the algorithm to stop.
+
+The entire `algorithm` thus consists of two parts:
+1. Training the Markov model
+2. Generating text from the Markov model
+
+Use the following snippet to help you accomplish the text-generating part of the algorithm (note that this code needs to be inside the `setup` function because we want to use p5.js's `random` function, which only exists after setup is called):
+
+```js
+function setup() {
+  let markovModel = createModel(trainingText);
+
+  const NUM_GENERATED_WORDS = 200; // We want to generate 200 words
+  let latestWord = "One"; // Start with this word, then overwrite the variable
+  let generatedText = [latestWord];
+  for (let i = 0; i < NUM_GENERATED_WORDS; i++) {
+    let possibleNextWords = markovModel[latestWord];
+    if (possibleNextWords !== undefined) {
+      // TO-DO: Randomly select a new next word
+      // TO-DO: Push the next word onto the generatedText array
+      // TO-DO: Update latestWord to indicate the new latest word
+    } else {
+      break; // Exit the loop early
+    }
+  }
+  generatedText = generatedText.join(" ");
+}
+```
+
+That's all - just put together the two parts and you're done! Feel free to try out your Markov generator with different texts as training data!
+
+Example output: [Here](https://junshern.github.io/creative-coding-workshop/week5_exercise_markov/)
+
 ## GitHub and Hosting Your Website
+1. Create an account on [GitHub](https://github.com/)
+2. `New repository`: Create a new repository (make sure to check YES for "Initialize this repository with a README")
+3. `Upload files`: Upload your website files to the repository, making sure that your `index.html` file is on the top-level of your repository (not inside a sub-folder).
+4. `Settings`: Scroll down to GitHub Pages, and under Source, select `master branch`.
+5. Wait for your site to be published!
 
 ---
 
-# 4. Project: [Preparation: Capstone Project](https://junshern.github.io/creative-coding-workshop/week5)
+# 4. Project: [Preparation: Capstone Project](https://junshern.github.io/creative-coding-workshop/week6)
 
 Inspiration:
+- Next week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
 - [p5.js Examples](https://p5js.org/examples/)
 - [Explorable Explanations](https://explorabl.es/)
+- [Algorithmic Music Composition with p5.js](https://junshern.github.io/algorithmic-music-tutorial/)
+
+Datasets:
+- [Open Data (Malaysia)](https://www.dosm.gov.my/v1/index.php?r=column3/accordion&menu_id=aHhRYUpWS3B4VXlYaVBOeUF0WFpWUT09)
+- [Kaggle datasets](https://www.kaggle.com/datasets)
 
 ---
 
