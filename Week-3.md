@@ -180,6 +180,8 @@ function draw() {
 Expected output: [Here](https://junshern.github.io/creative-coding-workshop/week3_exercise_arrays/)
 
 ## [Functions](https://javascript.info/function-basics)
+- Functions are modular, reusable pieces of code which we can use to do things.
+- Vanilla (pure) JavaScript comes with some functions, we can get more functions written by other people by downloading libraries, and we can also write our own functions. Can you think of a few functions we have already used?
 - Input: Parameters / Arguments
 - Output: The `return` keyword
 - Good use of functions and good names of functions make code readable without needing comments!
