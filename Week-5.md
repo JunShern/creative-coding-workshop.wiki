@@ -278,5 +278,5 @@ Inspiration:
 
 ---
 
-# 5. Feedback
+# 6. Feedback
 Please fill up the [feedback form](https://goo.gl/forms/haXxEKp9PKdRGRrw2) so that I can improve future sessions!
