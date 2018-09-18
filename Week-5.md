@@ -52,10 +52,11 @@ console.log(user);
 ### Exercise 5.2
 Create a function `credentialsMatch` that takes as input two different `user` objects, and returns `true` if their `username` and `password` properties are the same, otherwise `false`.
 
-```
+```js
 function credentialsMatch(user1, user2) {
   // TO-DO: compare user1 and user2, and return true or false
 }
+```
 
 Example output:
 
@@ -257,12 +258,14 @@ Example output: [Here](https://junshern.github.io/creative-coding-workshop/week5
 
 # 5. Next Week: Capstone Project
 
-Next week is our final week, and it is the culmination of everything we've learnt. We will learn a bit about how to get real data into our applications, 
+Next week is our final week, and it is the culmination of everything we've learnt. We will learn a bit about how to get real data into our applications, then the remaining time of the session will be given to you, to work on a project of your own direction for the first time!
 
-Your task: _Create a web project of your own choice. This can be interactive art, a game, a landing page, a data visualization page, or anything you can dream of._
+Your task: 
+_Create a web project of your own choice. This can be interactive art, a game, a landing page, a data visualization page, or anything you can dream of._
 
 Guidelines:
 - To be hosted on GitHub Pages (it must be a **static site** - does not retain information between sessions)
+- Start with a small project first, something you are confident you can easily achieve within an hour, and develop that further after you have the basics working.
 - I would love to show-off your projects on the course website and/or social media, to show the world what you've accomplished in just 6 weeks! If you don't want this happening, just let me know. :) 
 
 Datasets:
