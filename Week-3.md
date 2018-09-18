@@ -195,6 +195,17 @@ function fillRandom() {
 }
 ```
 
+Example with two inputs and one output:
+```js
+function isWithinRange(number, min, max) {
+  if (number >= min && number <= max) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+
 ### Exercise 3.9
 Create a function `calcMean` that takes as input an array of numbers, and returns the mean-average value of those numbers.
 
