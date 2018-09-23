@@ -265,7 +265,7 @@ _Create a web project of your own choice. This can be interactive art, a game, a
 
 Guidelines:
 - To be hosted on GitHub Pages (it must be a **static site** - does not retain information between sessions)
-- Start with a small project first, something you are confident you can easily achieve within an hour, and develop that further after you have the basics working.
+- **Start with a small project first**, something you are confident you can easily achieve within an hour, and develop that further after you have the basics working.
 - I would love to show-off your projects on the course website and/or social media, to show the world what you've accomplished in just 6 weeks! If you don't want this happening, just let me know. :) 
 
 Datasets:
