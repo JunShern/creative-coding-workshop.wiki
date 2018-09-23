@@ -21,7 +21,7 @@ npm install http-server -g
 ```bash
 http-server
 ```
-By default, this will run the contents of the directory on a local web server on port 8080. You can go to this server by going to the URL localhost:8080 in your web browser. 
+By default, this will run the contents of the directory on a local web server on port 8080. You can go to this server by going to the URL [http://localhost:8080](http://localhost:8080) in your web browser. 
 
 ## Using Python:
 1. Install [Python](https://www.python.org/).
@@ -33,4 +33,4 @@ python -m http.server
 # If Python version returned above is 2.X
 python -m SimpleHTTPServer
 ```
-By default, this will run the contents of the directory on a local web server on port 8000. You can go to this server by going to the URL localhost:8000 in your web browser. 
+By default, this will run the contents of the directory on a local web server on port 8000. You can go to this server by going to the URL [http://localhost:8080](http://localhost:8080) in your web browser. 
