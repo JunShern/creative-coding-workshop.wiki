@@ -9,13 +9,15 @@ This is fine for testing simple programs, but you may find that when you want to
 To get around these security restrictions, we need to use a **server** to send our files to the browser using a more secure protocol. For testing purposes, the simplest kind of server would be a local server which serves the files using a protocol called **HTTP**.
 
 ## Using Node:
-1. Install [Node.js](https://nodejs.org/en/).
-2. Install the `http-server` package using the Node Package Manager (NPM):
+1. Download the [Node.js](https://nodejs.org/en/) installer.
+2. Run the installer.
+3. Open up the Command Line on your machine (Windows: PowerShell, Mac: Terminal).
+4. Enter the following command to use Node Package Manager (NPM) to install the `http-server` package:
 ```bash
 npm install http-server -g
 ```
-3. Navigate to your website's directory (See Using the Command Line).
-4. Run the server:
+5. Navigate to your website's directory (See [Using the Command Line](https://github.com/JunShern/creative-coding-workshop/wiki/Using-the-Command-Line)).
+6. Run the server:
 ```bash
 http-server
 ```
