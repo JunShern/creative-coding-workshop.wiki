@@ -14,6 +14,9 @@ _(Image source: https://hackernoon.com/12-amazing-javascript-shorthand-technique
 5. `Settings`: Scroll down to GitHub Pages, and under Source, select `master branch`.
 6. Wait for your site to be published!
 
+## (Optional) Working with Local Files
+If you want your program to interact with files on your computer (_local files_), you'll need to use a local web server to serve your files to Chrome. Check out the instructions [here](https://github.com/JunShern/creative-coding-workshop/wiki/Running-a-simple-local-HTTP-server)!
+
 ---
 
 # 3. Capstone Project
@@ -26,16 +29,16 @@ Guidelines:
 - **Start with a small project first**, something you are confident you can easily achieve within an hour, and develop that further after you have the basics working.
 - I would love to show-off your projects on the course website and/or social media, to show the world what you've accomplished in just 6 weeks! If you don't want this happening, just let me know. :) 
 
+Inspiration:
+- [Explorable Explanations](https://explorabl.es/)
+- [p5.js Examples](https://p5js.org/examples/)
+- This week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
+- [The Coding Train YouTube channel](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
+- [Algorithmic Music Composition with p5.js](https://junshern.github.io/algorithmic-music-tutorial/)
+
 Datasets:
 - [Open Data (Malaysia)](https://www.dosm.gov.my/v1/index.php?r=column3/accordion&menu_id=aHhRYUpWS3B4VXlYaVBOeUF0WFpWUT09)
 - [Kaggle datasets](https://www.kaggle.com/datasets)
-
-Inspiration:
-- This week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
-- [Explorable Explanations](https://explorabl.es/)
-- [p5.js Examples](https://p5js.org/examples/)
-- [The Coding Train YouTube channel](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
-- [Algorithmic Music Composition with p5.js](https://junshern.github.io/algorithmic-music-tutorial/)
 
 ---
 
