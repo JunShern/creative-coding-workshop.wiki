@@ -31,7 +31,7 @@ Datasets:
 - [Kaggle datasets](https://www.kaggle.com/datasets)
 
 Inspiration:
-- Next week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
+- This week's [demo](https://junshern.github.io/creative-coding-workshop/week6)
 - [Explorable Explanations](https://explorabl.es/)
 - [p5.js Examples](https://p5js.org/examples/)
 - [The Coding Train YouTube channel](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
